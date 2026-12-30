@@ -259,10 +259,10 @@ a:active {color:#3B3C36; background-color:#f9d923;}/*Se activa cuando el usuario
 /*Enlaces para nav*/
 nav a:link, nav a:visited{ color:white; background-color:#8844FF; }
 nav a:hover, nav a:focus{ color:#3B3C36; background-color:#f9d923; text-decoration:none; }
-nav a:active{ color:white; background-color:#0077c2; }
+nav a:active{ color:white; background-color:#005A94; }
 
 /*Enlaces para aside y footer*/
-aside a:link, footer a:link{ color:#0077c2; }
+aside a:link, footer a:link{ color:#005A94; }
 aside a:visited, footer a:visited{ color:#5b2bb5; }
 aside a:hover, footer a:hover{ color:#005a94; text-decoration:underline; }
 aside a:active, footer a:active{ background-color:#f9d923; color:#3B3C36; }
