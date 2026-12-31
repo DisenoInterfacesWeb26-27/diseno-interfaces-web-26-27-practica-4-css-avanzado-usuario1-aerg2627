@@ -64,7 +64,6 @@ article{
 }
 #contacto{
 color:#000000;
-text-align: left;
 }
 /*Texto*/
 pre,small{
@@ -121,7 +120,7 @@ nav,footer{
 /*Contenido y texto*/
 p{
    line-height:1.5em;/*tamaño lineas*/
-   text-align:justify;
+   text-align:left;
 }
 pre{
     text-indent:1em;
