@@ -76,7 +76,7 @@ fieldset{
     background-color:#E5E5E5;
 }
 legend{
-    color:#0077c2;
+    color: #004080;
 }
 input,textarea{
     color:#3B3C36;
@@ -268,7 +268,7 @@ aside a:hover, footer a:hover{ color:#005a94; text-decoration:underline; }
 aside a:active, footer a:active{ background-color:#f9d923; color:#3B3C36; }
 
 /*Enlaces contacto*/
-#contacto a:link{color: orange;}
+#contacto a:link{color: #A34700;}
 #contacto a:visited{color:#5b2bb5;}
 #contacto a:hover{color:greenyellow; text-decoration: underline;}
 #contacto a:active{color:#3B3C36;background-color:#f9d923;}
