@@ -248,7 +248,7 @@ right: 0em;
 
 table tr:first-child th{background-color:#0077c2;}
 table tr:nth-child(odd) td{background-color: green;} /* Filas impares */
-table tr:nth-child(even) td{ background-color: red;} /* Filas pares */
+table tr:nth-child(even) td{ background-color:#B00000;} /* Filas pares */
 /*Enlaces en orden LVHA*//*cambio color a :link*/
 a:link { color: #005A94;}/*No visitado por el usuario*/
 a:visited {color: #5b2bb5;}/*Visitado por el usuario*/
